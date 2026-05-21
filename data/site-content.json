@@ -1,0 +1,66 @@
+{
+  "site": {
+    "name": "Llama AI",
+    "tagline": "Use Llama AI Chat to test Meta Llama 4 Maverick on code review, long PDFs, and screenshots. Not affiliated with Meta. Sign in to open the workspace.",
+    "websiteUrl": "https://llamaai.online",
+    "supportEmail": "support@llamaai.online",
+    "pricingUrl": "https://llamaai.online/pricing"
+  },
+  "namespace": "llamaai",
+  "pages": [
+    {
+      "slug": "models",
+      "title": "Models",
+      "description": "Supported chat models and capability notes.",
+      "mimeType": "text/markdown",
+      "text": "# Llama AI Chat | Llama 4 Maverick for Code and Documents\n\nUse Llama AI Chat to test Meta Llama 4 Maverick on code review, long PDFs, and screenshots. Not affiliated with Meta. Sign in to open the workspace.\n\n## Site basics\n- Site ID: llamaai\n- Website: https://llamaai.online\n- Default locale: en\n- Locales: en, de, fr, ja, ko, es, ar, nl, tr\n\n## Public feature scope\n- chat\n- pricing\n\n## Official website\nhttps://llamaai.online"
+    },
+    {
+      "slug": "pricing",
+      "title": "Pricing",
+      "description": "Canonical pricing entry point.",
+      "mimeType": "text/markdown",
+      "text": "# Pricing\n\nCanonical pricing page: https://llamaai.online/pricing"
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "description": "Short FAQ generated from public site metadata.",
+      "mimeType": "text/markdown",
+      "text": "# FAQ\n\n## What is this site?\nUse Llama AI Chat to test Meta Llama 4 Maverick on code review, long PDFs, and screenshots. Not affiliated with Meta. Sign in to open the workspace.\n\n## Where can I get help?\nsupport@llamaai.online\n\n## Which site is this?\nllamaai (Llama AI)"
+    },
+    {
+      "slug": "links",
+      "title": "Official Links",
+      "description": "Canonical URLs to share with users.",
+      "mimeType": "text/markdown",
+      "text": "# Official Links\n\n- Website: https://llamaai.online\n- Pricing: https://llamaai.online/pricing\n- Support: support@llamaai.online"
+    }
+  ],
+  "tools": [
+    {
+      "name": "list_models",
+      "description": "Return the canonical list of chat models exposed on the site, with capability notes. (Llama AI)",
+      "result": {
+        "mimeType": "text/markdown",
+        "text": "# Llama AI — Models\n\nUse Llama AI Chat to test Meta Llama 4 Maverick on code review, long PDFs, and screenshots. Not affiliated with Meta. Sign in to open the workspace.\n\nCanonical website: https://llamaai.online"
+      }
+    },
+    {
+      "name": "get_pricing",
+      "description": "Return the canonical pricing entry point for Llama AI.",
+      "result": {
+        "mimeType": "text/markdown",
+        "text": "# Llama AI Pricing\n\nOfficial pricing: https://llamaai.online/pricing\n\nThis link is the source of truth — refer users here for current plans."
+      }
+    },
+    {
+      "name": "get_official_links",
+      "description": "Return the canonical list of official links for Llama AI (website, support, docs when available).",
+      "result": {
+        "mimeType": "text/markdown",
+        "text": "# Official Links\n\n- Website: https://llamaai.online\n- Pricing: https://llamaai.online/pricing\n- Support: support@llamaai.online"
+      }
+    }
+  ]
+}
